@@ -37,7 +37,7 @@ metricas_ventana as (
 --SELECT final
 --junto a las columnas ya calculadas, y le agrego una comparación entre
 -- los ingresos totales del mes y su promedio de esa misma categoria
---el CASE WHEN devuelve si el mes fue 'Exitoso' o 'Bajo el promedio' ne base a la condicion que se coloco
+--el CASE WHEN devuelve si el mes fue 'Exitoso' o 'Bajo el promedio' en base a la condicion que se coloco
 
 SELECT
       to_char (mv.mes_venta, 'Month') as mes_venta  
